@@ -237,8 +237,8 @@ body.locked .wrap{visibility:hidden}
   const SOQL_INFO="SELECT CloseDate, COUNT(Id) cant, SUM(Amount) total FROM Opportunity WHERE StageName = 'Closed Won' AND CloseDate = THIS_MONTH AND Type IN ('Nuevo Personales','Renovación Personales') GROUP BY CloseDate ORDER BY CloseDate";
   // Corte diario: lo reemplaza la tarea programada de las 16:30 (hora Buenos Aires)
   /*DATA-START*/
-  const SNAPSHOT={at:"2026-12-03T16:36:00-03:00",rows:[
-    ["2026-12-01",4,17500000],["2026-12-02",5,21200000],["2026-12-03",8,34400000],["2026-12-04",1,3300000]
+  const SNAPSHOT={at:"2026-12-04T14:25:00-03:00",rows:[
+    ["2026-12-01",4,17500000],["2026-12-02",5,21200000],["2026-12-03",8,34400000],["2026-12-04",5,23600000]
   ]};
   /*DATA-END*/
 
